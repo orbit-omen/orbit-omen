@@ -1,81 +1,115 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/b3/28/48/b328485a2251f9a04113cc76c22dec39.jpg" width="100%" alt="An autumn journey beneath golden trees"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=ORBITOMEN&fontSize=56&fontColor=C9A7FF&fontAlignY=55&desc=INDEPENDENT%20DEVELOPER%20%E2%80%A2%20CREATING%20BEYOND%20THE%20ORDINARY&descSize=11&descAlignY=90&descColor=F2B8DC" width="100%" alt="OrbitOmen"/>
-
-<p><i>Building ideas into software. One orbit at a time.</i></p>
-
-[![GitHub](https://img.shields.io/badge/GitHub-orbit--omen-171321?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orbit-omen)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-9B6BCE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orbit-omen?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=orbit-omen&style=for-the-badge&color=bb8fce&label=PROFILE+VIEWS)](https://github.com/orbit-omen)
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · orbit-omen</sub></p>
+<h1>OrbitOmen</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in india</sub></p>
+<p><a href="https://github.com/orbit-omen">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/186267884?u=4d9f933841b96469d05ea10e73fe0eda53f7fedc&amp;v=4" width="180" alt="OrbitOmen GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## ✦ About the creator
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · Shell · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 4 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>93 contributions · 15 active days</p></td>
+</tr>
+</table>
 
-I'm an independent developer building software, tools, and experiments under **OrbitOmen**.
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-I enjoy turning ambitious ideas into useful things — from desktop applications and developer utilities to Minecraft tools and creative software. I care about performance, thoughtful interfaces, and the little details that make software feel complete.
+<h2>Proof at a glance</h2>
 
-> *Curiosity sets the coordinates. Code makes the journey.*
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>93</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-## ⟡ The OrbitOmen universe
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="OrbitOmen GitHub proof metrics" />
+</picture>
+</p>
 
-| Project | Mission |
-|:--|:--|
-| **[Orbit Launcher](https://github.com/orbit-omen)** | A custom Minecraft launcher experience. |
-| **Aetheris** | A Windows screen-recording project. |
-| **OrbitCord** | Discord-focused client and tooling experiments. |
-| **MineMotion** | Desktop workflows for Minecraft animation. |
-| **StuffStock** | A home for Minecraft mods, plugins, and pack resources. |
-| **Orbit Vault** | A privacy-focused file vault concept. |
+<h2>Selected work</h2>
 
-<sub>Projects are evolving. Visit the repositories for their latest status.</sub>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&repos=orbit-omen%2Forbit-omen.github.io%2Corbit-omen%2Fblob-stuffstock%2Corbit-omen%2FOrbit-Server-Manager%2Corbit-omen%2FArrpcTrayWrapper&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&repos=orbit-omen%2Forbit-omen.github.io%2Corbit-omen%2Fblob-stuffstock%2Corbit-omen%2FOrbit-Server-Manager%2Corbit-omen%2FArrpcTrayWrapper&v=recruiter-projects-1&mode=dark" width="100%" alt="OrbitOmen selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/orbit-omen/orbit-omen.github.io">orbit-omen.github.io</a></h3>
+<p>Portfolio</p>
+<p><sub>JavaScript · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/orbit-omen/orbit-omen.github.io">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-## ⌘ Tools in my orbit
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/orbit-omen/blob-stuffstock">blob-stuffstock</a></h3><p>Raw blob storage and asset host for StuffStock by OrbitOmen — the batch Minecraft mods, plugins, and pack manager.</p><p><sub>Open source · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/orbit-omen/Orbit-Server-Manager">Orbit-Server-Manager</a></h3><p>Orbit Server Manager is a sleek Cosmic Purple Minecraft Java server manager built with CustomTkinter. Features 1-click zero-config public hosting via</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/orbit-omen/ArrpcTrayWrapper">ArrpcTrayWrapper</a></h3><p>A lightweight, zero-window Windows system tray wrapper to run and manage &quot;arrpc&quot; in the background.</p><p><sub>Open source · ⭐ 1</sub></p></td>
+</tr>
+</table>
 
-<div align="center">
+<h2>Technical toolkit</h2>
 
-![Rust](https://img.shields.io/badge/Rust-CE6B43?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="OrbitOmen technology stack" />
+</picture>
+</p>
 
-</div>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>55% of public code</sub></td>
+<td width="20%" align="center"><strong>Shell</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+</tr>
+</table>
 
-## ◌ Signals from GitHub
+<h2>Consistency signal</h2>
 
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=orbit-omen&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186267884%3Fu%3D4d9f933841b96469d05ea10e73fe0eda53f7fedc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="OrbitOmen contribution activity" />
+</picture>
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=orbit-omen&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C6A3FF&icon_color=FF9EDB&text_color=E9E2F2&ring_color=C6A3FF" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orbit-omen&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C6A3FF&text_color=E9E2F2" alt="Most used languages"/>
+<hr />
 
-<br/>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/orbit-omen">GitHub</a></td>
+</tr>
+</table>
 
-<img src="https://streak-stats.demolab.com?user=orbit-omen&hide_border=true&background=0D0B14&ring=C6A3FF&fire=FF9EDB&currStreakLabel=C6A3FF&sideLabels=E9E2F2&dates=9B91A8" alt="Contribution streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-### ✧ Beyond the ordinary
-
-[**Explore the repositories →**](https://github.com/orbit-omen?tab=repositories)
-
-[Spider-Man energy, for the plot. ↗](https://tenor.com/en-IN/view/polyester-spiderman-spiderman-edit-saturation-slop-elite-ball-knowledge-tasm-gif-2097807461523431257)
-
-<br/>
-
-<sub>✦ Made with curiosity, late-night ideas, and a little cosmic chaos. ✦</sub>
-
-</div>
+<p align="center"><sub>OrbitOmen · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
